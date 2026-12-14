@@ -1,6 +1,7 @@
 import { useContext } from 'react';
 import { ThemeContext } from './ThemeContext';
 import { projects } from '../data/projects';
+import cedarShopLogo from '../assets/cedar-shop-logo.png';
 
 const messagingStack = ['React', 'Vite', 'Tailwind CSS', 'Axios', 'Socket.IO Client', 'Node.js', 'Express', 'Passport.js', 'Express Session', 'Socket.IO', 'Multer', 'Prisma', 'PostgreSQL'];
 
@@ -34,6 +35,26 @@ function ProjectCard({ project }) {
                     </a>
                     <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" aria-label={`View ${project.title} source on GitHub (new tab)`} className="inline-flex min-h-11 items-center rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold transition-colors hover:bg-violet-50 focus-visible:outline-violet-500 motion-reduce:transition-none dark:border-slate-700 dark:hover:bg-slate-800">GitHub</a>
                 </div>
+            </div>
+        </article>
+    );
+}
+
+function CedarShopProject() {
+    return (
+        <article className="mb-10 grid gap-6 rounded-3xl border border-violet-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-950 sm:p-7 lg:grid-cols-[1.2fr_1fr] lg:gap-10">
+            <div>
+            <p className="mb-3 inline-flex rounded-lg bg-amber-200 px-3 py-1 text-xs font-bold uppercase tracking-wider text-amber-950 dark:bg-amber-200/10 dark:text-amber-200">Collaborative work / Full stack</p>
+            <h3 className="text-3xl font-extrabold tracking-tight">Cedar Shop<span className="text-violet-600 dark:text-blue-400">.</span></h3>
+            <p className="mb-4 mt-3 max-w-3xl leading-relaxed text-slate-600 dark:text-slate-300">A full-stack application built with a team for a real client, supporting day-to-day operations such as inventory, orders, and deliveries. Working together and meeting with the client helped me strengthen my collaboration skills while solving practical problems. The project is still being improved.</p>
+            <StackBadges stack={['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Firebase', 'Cloud Firestore', 'Firebase Functions']} />
+            <div className="mt-5 flex flex-wrap gap-3">
+                <a href="https://cedarshop.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-xl bg-violet-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-violet-800 focus-visible:outline-violet-500 dark:bg-blue-600 dark:hover:bg-blue-700">View Cedar Shop</a>
+                <a href="https://github.com/Amanuel-Naizghi/cedarshop" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold transition-colors hover:bg-violet-50 focus-visible:outline-violet-500 dark:border-slate-700 dark:hover:bg-slate-800">GitHub fork</a>
+            </div>
+            </div>
+            <div className="flex items-center justify-center rounded-2xl bg-violet-50 p-6 dark:bg-slate-900 sm:p-8">
+                <img src={cedarShopLogo} alt="Cedar Shop logo" className="w-full max-w-sm object-contain" />
             </div>
         </article>
     );
@@ -96,6 +117,7 @@ export default function Projects() {
                     <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl">Things I've built<span className="text-violet-600 dark:text-blue-400">.</span></h2>
                     <p className="mt-3 max-w-2xl text-slate-600 dark:text-slate-300">From real-time conversations to JavaScript fundamentals. Explore the projects and the tools behind them.</p>
                 </div>
+                <CedarShopProject />
                 <MessagingProject />
                 <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2">
                     <h3 className="text-xl font-bold">More from my workbench</h3>
