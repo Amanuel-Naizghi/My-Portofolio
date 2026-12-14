@@ -59,7 +59,7 @@ export const projects = [
         image: weather,
         title: "Weather App",
         description: "Fetches weather data from a third-party API and displays it using vanilla JavaScript and DOM updates.",
-        liveUrl: "https://amanuel-naizghi.github.io/Weather-App/",
+        liveUrl: "https://amanuel-naizghi.github.io/Weather-App/?v=2",
         githubUrl: "https://github.com/Amanuel-Naizghi/Weather-App",
         stack: ["HTML", "CSS", "JavaScript", "API Integration"],
     }
